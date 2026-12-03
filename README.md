@@ -25,6 +25,3 @@ In addition, i can also be the solution for your company profile website develop
 - Email : [hilalmwork@gmail.com](mailto:hilalmwork@gmail.com)
 - WhatsApp : [Hilal Muzaki](https://wa.me/6289612812239?text=Hi%20Hilal)
 - Telegram : [@hilalmuzaki](https://t.me/hilalmuzaki)
-
-
-tes
